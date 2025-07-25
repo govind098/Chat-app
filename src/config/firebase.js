@@ -8,7 +8,7 @@ import { toast } from "react-toastify";
 
 
 const firebaseConfig = {
-    apiKey: "AIzaSyBZgfwWFiza0CQ_O9TE_M0ryyQqARkerAA",
+    apiKey: "",
     authDomain: "chat-app-c7f7f.firebaseapp.com",
     projectId: "chat-app-c7f7f",
     storageBucket: "chat-app-c7f7f.appspot.com",
